@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "the_end_update",
+  "version": "${version}",
+  "name": "The End Update",
+  "description": "A post-Ender Dragon expansion: awakening beacons, a floating gateway, and the Outer End dimension foundation.",
+  "authors": ["G DAWG!"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.gdawg.theendupdate.TheEndUpdate"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
