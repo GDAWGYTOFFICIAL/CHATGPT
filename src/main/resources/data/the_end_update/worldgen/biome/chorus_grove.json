@@ -1,0 +1,31 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.0,
+  "attributes": {
+    "minecraft:visual/fog_color": "#B7A6D6",
+    "minecraft:visual/sky_color": "#30224E",
+    "minecraft:visual/water_fog_color": "#B7A6D6"
+  },
+  "effects": {
+    "water_color": "#C6B5FF",
+    "grass_color": "#A58BD8",
+    "foliage_color": "#8D6CC9"
+  },
+  "carvers": [],
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:chorus_plant"
+    ],
+    []
+  ]
+}

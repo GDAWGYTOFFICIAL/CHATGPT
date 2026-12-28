@@ -3,12 +3,16 @@
   "id": "the_end_update",
   "version": "${version}",
   "name": "The End Update",
-  "description": "A post-Ender Dragon expansion: awakening beacons, a floating gateway, and the Outer End dimension foundation.",
-  "authors": ["G DAWG!"],
+  "description": "A post-Ender Dragon expansion with awakened beacons, linked gateways, four Outer End biomes, and three discoverable structures.",
+  "authors": [
+    "G DAWG!"
+  ],
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.gdawg.theendupdate.TheEndUpdate"]
+    "main": [
+      "com.gdawg.theendupdate.TheEndUpdate"
+    ]
   },
   "depends": {
     "fabricloader": ">=0.19.5",

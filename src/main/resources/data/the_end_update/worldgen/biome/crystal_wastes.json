@@ -3,12 +3,29 @@
   "temperature": 0.5,
   "downfall": 0.0,
   "attributes": {
-    "minecraft:visual/fog_color": "#727272",
-    "minecraft:visual/sky_color": "#646464"
+    "minecraft:visual/fog_color": "#AFA3D9",
+    "minecraft:visual/sky_color": "#281D4A",
+    "minecraft:visual/water_fog_color": "#AFA3D9"
   },
   "effects": {
-    "water_color": "#3f76e4"
+    "water_color": "#B7A5FF",
+    "grass_color": "#9B7BE8",
+    "foliage_color": "#6B4CA5"
   },
   "carvers": [],
-  "features": []
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:chorus_plant"
+    ],
+    []
+  ]
 }

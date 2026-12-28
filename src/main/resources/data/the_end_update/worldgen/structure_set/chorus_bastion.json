@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "the_end_update:chorus_bastion",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 861242,
+    "spacing": 34,
+    "separation": 8,
+    "spread_type": "triangular"
+  }
+}

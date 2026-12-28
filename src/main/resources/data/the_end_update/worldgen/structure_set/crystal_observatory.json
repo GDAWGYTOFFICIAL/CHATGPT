@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "the_end_update:crystal_observatory",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 861241,
+    "spacing": 26,
+    "separation": 8,
+    "spread_type": "triangular"
+  }
+}
