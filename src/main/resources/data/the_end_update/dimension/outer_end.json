@@ -1,5 +1,5 @@
 {
-  "type": "minecraft:the_end",
+  "type": "the_end_update:outer_end",
   "generator": {
     "type": "minecraft:noise",
     "settings": "minecraft:end",
